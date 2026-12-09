@@ -339,8 +339,9 @@
   .st-card .role { margin-top: calc(var(--b) * 10); padding-top: calc(var(--b) * 5); border-top: 1.5px solid var(--ink); font-size: calc(var(--b) * 9.5); font-weight: 700; letter-spacing: .06em; }
   .st-card .ph {
     width: calc(var(--b) * 96); height: calc(var(--b) * 116); margin: calc(var(--b) * 12) auto; border-radius: calc(var(--b) * 6);
-    background: var(--accent) url(card-photo.webp) center / cover; box-shadow: inset 0 0 0 1px rgba(0,0,0,.06);
+    background: var(--accent); box-shadow: inset 0 0 0 1px rgba(0,0,0,.06); overflow: hidden;
   }
+  .st-card .ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .st-card .row {
     display: flex; justify-content: space-between; align-items: flex-end; gap: 6px;
     font-size: calc(var(--b) * 9); font-weight: 700; letter-spacing: .03em; padding: calc(var(--b) * 6) 0 calc(var(--b) * 3); border-bottom: 1.5px dotted var(--ink);
@@ -564,7 +565,7 @@
         <h4>ANALYST<br />CARD</h4>
         <span class="yr">2027</span>
         <div class="role">MMA // MCGILL DESAUTELS</div>
-        <div class="ph"></div>
+        <div class="ph"><img src="card-photo.webp" alt="" width="240" height="288" /></div>
         <div class="row"><span>NAME</span><b>S. (IRIS) CHEN</b></div>
         <div class="row"><span>FOCUS</span><b>MARKETING ANALYTICS</b></div>
         <div class="row"><span>BASE</span><b>MONTRÉAL</b></div>
